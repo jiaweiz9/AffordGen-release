@@ -1,0 +1,30 @@
+{
+  "env_info": {
+    "env_id": "teapot",
+    "env_kwargs": {
+      "obs_mode": "pointcloud",
+      "control_mode": "pd_ee_pose",
+      "render_mode": "rgb_array",
+      "reward_mode": null,
+      "enable_shadow": false,
+      "object_id": 0,
+      "sim_backend": "auto",
+      "shader_dir": "default"
+    },
+    "max_episode_steps": 1000
+  },
+  "commit_info": null,
+  "episodes": [
+    {
+      "episode_id": 0,
+      "episode_seed": 4242,
+      "control_mode": "pd_ee_pose",
+      "elapsed_steps": 133,
+      "reset_kwargs": {
+        "options": {},
+        "seed": 4242
+      },
+      "success": true
+    }
+  ]
+}

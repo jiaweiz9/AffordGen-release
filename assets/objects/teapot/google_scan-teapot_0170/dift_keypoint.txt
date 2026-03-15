@@ -1,0 +1,4 @@
+afford index: 4325
+function index: 2038
+afford pos: -5.949336 55.902882 -85.720207
+function pos: 0.239061 42.643559 126.016922

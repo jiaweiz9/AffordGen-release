@@ -1,0 +1,89 @@
+{
+  "env_info": {
+    "env_id": "knife-hrz",
+    "env_kwargs": {
+      "obs_mode": "pointcloud",
+      "control_mode": "pd_ee_pose",
+      "render_mode": "rgb_array",
+      "reward_mode": null,
+      "enable_shadow": false,
+      "object_id": 2,
+      "sim_backend": "auto",
+      "shader_dir": "default"
+    },
+    "max_episode_steps": 1000
+  },
+  "commit_info": null,
+  "episodes": [
+    {
+      "episode_id": 0,
+      "episode_seed": 4242,
+      "control_mode": "pd_ee_pose",
+      "elapsed_steps": 127,
+      "reset_kwargs": {
+        "options": {
+          "grid": true,
+          "noise": true
+        },
+        "seed": 4242
+      },
+      "success": false
+    },
+    {
+      "episode_id": 1,
+      "episode_seed": 4243,
+      "control_mode": "pd_ee_pose",
+      "elapsed_steps": 133,
+      "reset_kwargs": {
+        "options": {
+          "grid": true,
+          "noise": true
+        },
+        "seed": 4243
+      },
+      "success": false
+    },
+    {
+      "episode_id": 2,
+      "episode_seed": 4244,
+      "control_mode": "pd_ee_pose",
+      "elapsed_steps": 126,
+      "reset_kwargs": {
+        "options": {
+          "grid": true,
+          "noise": true
+        },
+        "seed": 4244
+      },
+      "success": false
+    },
+    {
+      "episode_id": 3,
+      "episode_seed": 4245,
+      "control_mode": "pd_ee_pose",
+      "elapsed_steps": 127,
+      "reset_kwargs": {
+        "options": {
+          "grid": true,
+          "noise": true
+        },
+        "seed": 4245
+      },
+      "success": false
+    },
+    {
+      "episode_id": 4,
+      "episode_seed": 4246,
+      "control_mode": "pd_ee_pose",
+      "elapsed_steps": 141,
+      "reset_kwargs": {
+        "options": {
+          "grid": true,
+          "noise": true
+        },
+        "seed": 4246
+      },
+      "success": false
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 **/__pycache__
 *egg-info*
-assets
+# assets
 data
-demo
+# demo
 garbage
 GEN_MESH
 real_tasks
