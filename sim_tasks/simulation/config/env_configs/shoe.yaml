@@ -1,0 +1,198 @@
+Shoe:
+  camera:
+    eye: [0.4, 0.0, 0.5]
+    target: [-0.2, 0.0, 0.25]
+    resolution: [512, 512] # RGBD sensor resolution 
+    fov: 1.5
+    near: 0.01
+    far: 100
+    render_size: 84 # size for human/eval rendering
+  
+  robot: 
+    qpos: [0.0, -0.164, 0, -2.431, 0, 2.268, 0.785, 0.04, 0.04,]
+
+  random:
+    x: [0.0, 0.05]
+    y: [0.0, 0.05]
+    z: [0.0, 0.0]
+    w: [-1.0, 1.0]
+
+  goals:
+    - name: "stand"
+      path: "assets/goals/desktop_stand/Wooden_Monitor_Stand.obj"
+      type: "actor"
+      position: [-0.1, -0.5, 0.029]
+      orientation: [0.5, 0.5, 0.5, 0.5]
+      scale: [0.8, 0.2, 0.2]
+      density: 100
+
+  workspace: [[-0.5, 0.5], [-1.0, 0.5], [0.002, 1.0]]
+
+  objects:
+  - left:
+      name: "shoe_0_l"
+      path: "assets/objects/shoe/google_scan-shoe_0010/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, -0.12, 0.067]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0013
+      density: 100
+      description: "real world scanned"
+      afford_pos: [-115.447052, 32.59222, -5.908597]
+      function_pos: [112.237999, 0.229413, -13.093019]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.04]
+    right: 
+      name: "shoe_0_r"
+      path: "assets/objects/shoe/google_scan-shoe_0010/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.15, 0.067]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0013
+      density: 100
+      description: "real world scanned"
+      afford_pos: [-115.447052, 32.59222, -5.908597]
+      function_pos: [112.237999, 0.229413, -13.093019]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.04]
+
+
+  ############## Test
+  # 包含平底扁平鞋，运动鞋，高跟鞋，篮球鞋，靴子，足球鞋
+
+  - left:  # 高跟鞋
+      name: "shoe_1_l"
+      path: "assets/objects/shoe/google_scan-shoe_0205/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, -0.12, 0.067]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 200
+      description: "real world scanned"
+      afford_pos: [-115.447052, 32.59222, -5.908597]
+      function_pos: [112.237999, 0.229413, -13.093019]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.04]
+    right: 
+      name: "shoe_1_r"
+      path: "assets/objects/shoe/google_scan-shoe_0205/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.15, 0.067]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 200
+      description: "real world scanned"
+      afford_pos: [-115.447052, 32.59222, -5.908597]
+      function_pos: [112.237999, 0.229413, -13.093019]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.04]
+
+
+  - left:  # 靴子
+      name: "shoe_2_l"
+      path: "assets/objects/shoe/google_scan-shoe_0060/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, -0.12, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 100
+      description: "real world scanned"
+      afford_pos: [-115.447052, 32.59222, -5.908597]
+      function_pos: [112.237999, 0.229413, -13.093019]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.04]
+    right: 
+      name: "shoe_2_r"
+      path: "assets/objects/shoe/google_scan-shoe_0060/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.15, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 100
+      description: "real world scanned"
+      afford_pos: [-115.447052, 32.59222, -5.908597]
+      function_pos: [112.237999, 0.229413, -13.093019]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.04] 
+    
+
+  - left:  # 篮球鞋 
+      name: "shoe_3_l"
+      path: "assets/objects/shoe/google_scan-shoe_0214/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, -0.12, 0.067]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 200
+      description: "real world scanned"
+      afford_pos: [-115.447052, 32.59222, -5.908597]
+      function_pos: [112.237999, 0.229413, -13.093019]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.04]
+    right: 
+      name: "shoe_3_r"
+      path: "assets/objects/shoe/google_scan-shoe_0214/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.15, 0.067]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 200
+      description: "real world scanned"
+      afford_pos: [-115.447052, 32.59222, -5.908597]
+      function_pos: [112.237999, 0.229413, -13.093019]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.04]  
+    
+
+
+  - left:  # 平底鞋
+      name: "shoe_4_l"
+      path: "assets/objects/shoe/google_scan-shoe_0033/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, -0.12, 0.067]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0011
+      density: 200
+      description: "real world scanned"
+      afford_pos: [-115.447052, 32.59222, -5.908597]
+      function_pos: [112.237999, 0.229413, -13.093019]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.04]
+    right: 
+      name: "shoe_4_r"
+      path: "assets/objects/shoe/google_scan-shoe_0033/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.15, 0.067]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0011
+      density: 200
+      description: "real world scanned"
+      afford_pos: [-115.447052, 32.59222, -5.908597]
+    
+
+  - left: #  中帮
+      name: "shoe_5_l"
+      path: "assets/objects/shoe/google_scan-shoe_0388/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, -0.12, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 200
+      description: "real world scanned"
+      afford_pos: [-115.447052, 32.59222, -5.908597]
+      function_pos: [112.237999, 0.229413, -13.093019]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.04]
+    right: 
+      name: "shoe_5_r" 
+      path: "assets/objects/shoe/google_scan-shoe_0388/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.15, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 200
+      description: "real world scanned"
+      afford_pos: [-115.447052, 32.59222, -5.908597]
+      function_pos: [112.237999, 0.229413, -13.093019]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.04]

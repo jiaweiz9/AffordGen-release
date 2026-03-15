@@ -1,0 +1,535 @@
+Mug:
+  camera:
+    eye: [0.4, -0.1, 0.3]
+    target: [-0.2, -0.1, 0.25]
+    resolution: [512, 512] # RGBD sensor resolution 
+    fov: 1.57
+    near: 0.01
+    far: 100
+    render_size: 84 # size for human/eval rendering
+  
+  robot: 
+    qpos: [0.0, -0.164, 0, -2.431, 0, 2.268, 0.785, 0.04, 0.04,]
+
+
+  random:
+    x: [0.02, 0.12]
+    y: [-0.15, -0.0]
+    z: [0.0, 0.0]
+    # w: [0.524, 2.617]
+    w: [-3.14, 0.0]
+
+  goals:
+    - name: "rack"
+      path: "assets/goals/simple_rack/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, -0.45, 0.151]
+      # orientation: [0.7, 0.7, 0, 0]
+      orientation: [0.5, 0.5, 0.5, 0.5]
+      scale: 0.15
+      density: 100
+
+  workspace: [[-0.5, 0.5], [-0.5, 0.5], [0.002, 1.0]]
+  
+  objects:
+  - name: "mug_0"
+    path: "assets/objects/mug/google_scan-mug_0160/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ -2.084352, -30.947937, -37.83456]
+    afford_pos: [ -3.50406, 32.33, -44.45937]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_1"
+    path: "assets/objects/mug/google_scan-mug_0482/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 9.771062, -7.952958, -60.704472]
+    afford_pos: [ -11.419293, 31.931398, -58.929001]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_2"
+    path: "assets/objects/mug/google_scan-mug_0920/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ -5.985762, -17.763411, -45.299477]
+    afford_pos: [ -6.721815, 45.180191, -41.793941]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_3"
+    path: "assets/objects/mug/omniobject3d-mug_008/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 9.163953, -14.839651, -39.214767]
+    afford_pos: [ -7.244086, 35.205032, -40.026878]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_4"
+    path: "assets/objects/mug/omniobject3d-mug_009/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 8.548317, -29.812784, -45.923443]
+    afford_pos: [ 6.043768, 17.37991, -38.91106]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_5"
+    path: "assets/objects/mug/phocal-mug_001/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 3.451632, -27.598207, -42.053047]
+    afford_pos: [ -10.762048, 38.564362, -34.977734]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_6"
+    path: "assets/objects/mug/phocal-mug_003/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 7.800045, 18.055956, -38.998711]
+    afford_pos: [ -5.705049, 41.374168, -42.749077]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_7"
+    path: "assets/objects/mug/phocal-mug_004/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 6.465128, -12.267748, -43.988842]
+    afford_pos: [ 2.777834, 22.31464, -45.253708]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_8"
+    path: "assets/objects/mug/phocal-mug_006/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 2.152932, -25.875536, -42.126675]
+    afford_pos: [ -8.893915, 35.203728, -42.723186]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_9"
+    path: "assets/objects/mug/phocal-mug_007/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 7.361623, -6.750762, -33.496277]
+    afford_pos: [ -4.322403, 22.460112, -27.297421]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_10"
+    path: "assets/objects/mug/phocal-mug_008/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ -5.857766, -41.224983, -50.287113]
+    afford_pos: [ -7.767312, 29.071388, -49.382446]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_11"
+    path: "assets/objects/mug/phocal-mug_011/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 3.932113, -3.821782, -41.870789]
+    afford_pos: [ 6.407694, 28.56238, -42.53038]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_12"
+    path: "assets/objects/mug/phocal-mug_013/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 4.27558, -2.7428, -39.895584]
+    afford_pos: [ -4.415525, 17.831781, -39.5326]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_13"
+    path: "assets/objects/mug/phocal-mug_014/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 4.616654, -31.240368, -39.450821]
+    afford_pos: [ 6.207607, 29.255661, -38.277969]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_14"
+    path: "assets/objects/mug/phocal-mug_016/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 3.369403, -1.823925, -38.542973]
+    afford_pos: [ 5.285903, 19.802668, -38.584091]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_15"
+    path: "assets/objects/mug/phocal-mug_017/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 3.302225, -5.228276, -26.49618]
+    afford_pos: [ -5.202313, 21.697866, -28.109262]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_16"
+    path: "assets/objects/mug/phocal-mug_018/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 3.195668, -8.090944, -32.032925]
+    afford_pos: [ 5.331724, 17.684635, -32.585457]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_17"
+    path: "assets/objects/mug/phocal-mug_021/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 6.323026, -42.215088, -38.331856]
+    afford_pos: [ 8.156747, 34.967091, -38.255959]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_18"
+    path: "assets/objects/mug/phocal-mug_026/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 3.419389, -20.818775, -24.265291]
+    afford_pos: [ 2.773273, -0.559842, -24.299364]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_19"
+    path: "assets/objects/mug/phocal-mug_027/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 3.411915, -32.900784, -61.326923]
+    afford_pos: [ -4.804317, 29.817686, -65.422882]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_20"
+    path: "assets/objects/mug/google_scan-mug_0438/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 3.947298, -24.818665, -46.304054]
+    afford_pos: [ 8.995293, 30.469324, -47.918209]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_21"
+    path: "assets/objects/mug/omniobject3d-mug_005/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 5.122633, -12.277856, -41.140961]
+    afford_pos: [ 9.36579, 34.06086, -42.012199]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_22"
+    path: "assets/objects/mug/omniobject3d-mug_006/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 3.119258, -11.882239, -35.884598]
+    afford_pos: [ -2.590789, 30.259565, -39.786301]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_23"
+    path: "assets/objects/mug/phocal-mug_002/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 6.72751, 18.590504, -39.223618]
+    afford_pos: [ 9.003781, 41.913006, -41.183212]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_24"
+    path: "assets/objects/mug/phocal-mug_005/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ -6.360428, -19.498587, -35.923431]
+    afford_pos: [ 7.980693, 37.190334, -38.451241]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_25"
+    path: "assets/objects/mug/phocal-mug_009/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 0.655564, -26.076067, -41.598824]
+    afford_pos: [ -10.874199, 38.985622, -42.331024]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_26"
+    path: "assets/objects/mug/phocal-mug_010/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 5.515457, -1.583596, -40.230015]
+    afford_pos: [ -5.673935, 26.749414, -40.62825]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_27"
+    path: "assets/objects/mug/phocal-mug_015/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 7.18205, -7.257477, -46.835129]
+    afford_pos: [ 7.999762, 38.172604, -46.591816]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_28"
+    path: "assets/objects/mug/phocal-mug_019/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ -6.011214, -33.494278, -33.915604]
+    afford_pos: [ -8.546025, 36.971428, -39.758518]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_29"
+    path: "assets/objects/mug/phocal-mug_020/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.001
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 5.420989, -3.473844, -34.935326]
+    afford_pos: [ -5.144566, 31.540728, -37.82061]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+
+
+# ------------------------------------------------------------------------------
+#  GEN MESH
+# ------------------------------------------------------------------------------
+
+  - name: "mug_30"
+    path: "GEN_MESH/processed_mug_diversify/output_mesh_Stein_2/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.08
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 5.420989, -3.473844, -34.935326]
+    afford_pos: [ -5.144566, 31.540728, -37.82061]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+
+  - name: "mug_31"
+    path: "GEN_MESH/processed_mug_diversify/output_mesh_Tea_2/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.1
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 5.420989, -3.473844, -34.935326]
+    afford_pos: [ -5.144566, 31.540728, -37.82061]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+
+  - name: "mug_32"
+    path: "GEN_MESH/processed_mug_diversify/output_mesh_Beer_2/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.1
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 5.420989, -3.473844, -34.935326]
+    afford_pos: [ -5.144566, 31.540728, -37.82061]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+
+  - name: "mug_33"
+    path: "GEN_MESH/processed_mug_diversify/output_mesh_Novelty_1/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.1
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 5.420989, -3.473844, -34.935326]
+    afford_pos: [ -5.144566, 31.540728, -37.82061]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+
+  - name: "mug_34"
+    path: "GEN_MESH/processed_mug_diversify/output_mesh_Tankard_0/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.08
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 5.420989, -3.473844, -34.935326]
+    afford_pos: [ -5.144566, 31.540728, -37.82061]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+
+
+  - name: "mug_35"
+    path: "GEN_MESH/processed_mug_diversify/output_mesh_Tankard_2/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.08
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 5.420989, -3.473844, -34.935326]
+    afford_pos: [ -5.144566, 31.540728, -37.82061]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+
+  - name: "mug_36"
+    path: "GEN_MESH/processed_mug_diversify/output_mesh_Beer_3/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.1
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 5.420989, -3.473844, -34.935326]
+    afford_pos: [ -5.144566, 31.540728, -37.82061]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]
+  
+  - name: "mug_37"
+    path: "GEN_MESH/processed_mug_diversify/output_mesh_Stein_0/urdf/urdf.urdf"
+    type: "articulation"
+    position: [-0.1, 0.05, 0.067]
+    orientation: [0.707, 0.707, 0, 0.0]
+    scale: 0.08
+    density: 500
+    description: "real world scanned"
+    function_pos: [ 5.420989, -3.473844, -34.935326]
+    afford_pos: [ -5.144566, 31.540728, -37.82061]
+    target_closing: [-1.0, 0.0, 0.0]
+    center_offset: [0.0, 0.0, -0.025]

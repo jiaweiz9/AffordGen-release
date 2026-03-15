@@ -1,0 +1,17 @@
+mani_skill
+torch
+torchvision
+numpy<2.0.0
+transforms3d
+termcolor
+hydra-core
+einops
+transformers
+diffusers[torch]
+numba
+wandb[media]
+fpsample
+open3d
+dill
+accelerate
+zarr

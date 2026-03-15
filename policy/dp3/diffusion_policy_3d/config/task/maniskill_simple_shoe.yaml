@@ -1,0 +1,39 @@
+name: teapot_env
+shape_meta: &shape_meta
+  # acceptable types: rgb, low_dim
+  obs:
+    point_cloud:
+      shape: [1024, 3]
+      type: point_cloud
+    agent_pos:
+      shape: [7]
+      type: ee_gripper # ee_pose_quat-7, ee_gripper-7, ee_gripper_quat-8, qpos-9
+  action:
+    shape: [7]
+
+env_runner: # Control the data collection point cloud post processing and env runner at the same time
+  _target_: diffusion_policy_3d.env_runner.maniskill_runner.ManiskillRunner
+  eval_episodes: 10
+  max_steps: 350
+  n_obs_steps: ${n_obs_steps}
+  n_action_steps: ${n_action_steps}
+  fps: 10
+  task_name: simple-shoe
+  object_id: 0
+  crop_method: "crop"
+  downsample_method: "farthest"
+  num_points: 1024
+  agent_mode: "ee_gripper"
+  noise_level: 0.0
+  use_point_rgb: ${policy.use_pc_color}
+
+
+dataset:
+  _target_: diffusion_policy_3d.dataset.maniskill_dataset.ManiskillDataset
+  zarr_path: demos/teapot/object_0/zarr_merged_tele10_tele20
+  horizon: ${horizon}
+  pad_before: ${eval:'${n_obs_steps}-1'}
+  pad_after: ${eval:'${n_action_steps}-1'}
+  seed: 42
+  val_ratio: 0.02
+  # max_train_episodes: 90

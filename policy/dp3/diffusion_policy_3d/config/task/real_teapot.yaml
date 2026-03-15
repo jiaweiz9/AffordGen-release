@@ -1,0 +1,33 @@
+name: teapot_env
+shape_meta: &shape_meta
+  # acceptable types: rgb, low_dim
+  obs:
+    point_cloud:
+      shape: [1024, 6]
+      type: point_cloud
+    agent_pos:
+      shape: [7]
+      type: ee_gripper # xyzrpy+g
+  action:
+    shape: [7] # xyzrpy+g
+
+# env_runner: # Control the data collection point cloud post processing and env runner at the same time
+#   _target_: diffusion_policy_3d.env_runner.real_teapot_runner.RealTeapotRunner
+#   eval_episodes: 1
+#   max_steps: 1000
+#   n_obs_steps: ${n_obs_steps}
+#   n_action_steps: ${n_action_steps}
+#   fps: 10
+#   task_name: teapot
+#   num_points: 2048
+#   use_point_rgb: ${policy.use_pc_color}
+
+dataset:
+  _target_: diffusion_policy_3d.dataset.real_dataset.RealPointCloudDataset
+  zarr_path: demos/teapot/object_0/zarr_merged_tele10_tele20
+  horizon: ${horizon}
+  pad_before: ${eval:'${n_obs_steps}-1'}
+  pad_after: ${eval:'${n_action_steps}-1'}
+  seed: 42
+  val_ratio: 0.02
+  # max_train_episodes: 90

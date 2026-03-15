@@ -1,0 +1,10 @@
+**/__pycache__
+*egg-info*
+assets
+data
+demo
+garbage
+GEN_MESH
+real_tasks
+tele_out*
+keypoint_transfer

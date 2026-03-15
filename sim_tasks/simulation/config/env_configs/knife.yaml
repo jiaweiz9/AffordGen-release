@@ -1,0 +1,269 @@
+Knife:
+  camera:
+    eye: [0.0, 0.5, 0.3]
+    target: [-0.1, 0, 0.23]
+    resolution: [512, 512]
+    fov: 1.5
+    near: 0.01
+    far: 100
+    render_size: 84 # size for human/eval rendering
+
+  robot: 
+    qpos: [0.0, -0.164, 0, -2.431, 0, 2.268, 0.785, 0.04, 0.04,]
+  
+  tray:
+    position: [-0.03, -0.25, 0.05]
+    half_size: [0.085, 0.13, 0.05]
+
+  workspace: [[-0.5, 0.5], [-0.5, 0.5], [0.01, 0.4]]
+  
+  goals:
+    - name: "eggplant0"
+      visual_path: "assets/goals/eggplant/eggplant0/visual.glb"
+      path: "assets/goals/eggplant/eggplant0/object.obj"
+      type: "actor"
+      position: [-0.1, -0.35, 0.03]
+      orientation: [0., -0.08, 1.0, 0.]
+      scale: 0.27
+      density: 1000
+  
+  objects:
+    - name: "knife0"
+      path: "assets/objects/knife/omniobject3d-knife_001/urdf/urdf.urdf"
+      type: "articulation"
+      position:  [-0.1, 0.15, 0.04]
+      orientation: [0,-0.707, -0.707,0]
+      scale: 0.001
+      density: 50
+      afford_pos: [16.838985, -87.287292, -19.674603]
+      function_pos: [1.908342, 69.647598, 8.802166]
+      target_closing: [-1, 0, 0]
+      center_offset: [0.0, 0.0, 0.012] # related to finger length and keypoint position errors
+
+    - name: "knife1"
+      path: "assets/objects/knife/omniobject3d-knife_002/urdf/urdf.urdf"
+      type: "articulation"
+      position:  [-0.1, 0.15, 0.03]
+      orientation: [0,-0.707, -0.707,0]
+      scale: 0.001
+      density: 50
+      afford_pos: [0.541942, -98.447227, -14.587210]
+      function_pos: [-0.358637, 51.661430, 22.856926]
+      target_closing: [-1, 0, 0]
+      center_offset: [0.0, 0.0, 0.01] # related to finger length and keypoint position errors
+    
+    - name: "knife2"
+      path: "assets/objects/knife/omniobject3d-knife_010/Aligned.obj"
+      type: "actor"
+      position:  [-0.1, 0.15, 0.03]
+      orientation: [0,-0.707, -0.707,0]
+      scale: 0.001
+      density: 100
+      afford_pos: [2.171844, -57.246761, -5.507516]
+      function_pos: [0.673160, 50.407513, 12.636396]
+      target_closing: [-1, 0, 0]
+      center_offset: [0.0, 0.0, -0.02] # related to finger length and keypoint position errors
+
+    - name: "knife3"
+      path: "assets/objects/knife/omniobject3d-knife_014/Aligned.obj"
+      type: "actor"
+      position:  [-0.1, 0.15, 0.03]
+      orientation: [0,-0.707, -0.707,0]
+      scale: 0.001
+      density: 100
+      afford_pos: [5.676429, -33.348461, 7.723003]
+      function_pos: [0.773102, 61.635780, 21.180592]
+      target_closing: [0, 0, -1]
+      center_offset: [0.0, 0.0, -0.01] # related to finger length and keypoint position errors
+
+    - name: "knife4"
+      path: "assets/objects/knife/omniobject3d-knife_017/Aligned.obj"
+      type: "actor"
+      position: [-0.1, 0.15, 0.03]
+      orientation: [0,-0.707, -0.707,0]
+      scale: 0.001
+      density: 100
+      afford_pos: [5.849750, -34.612217, 1.534285]
+      function_pos: [0.858973, 39.272408, 8.563009]
+      target_closing: [0, 0, -1]
+      center_offset: [0.0, 0.0, -0.01] # related to finger length and keypoint position errors
+
+    - name: "knife5"
+      path: "assets/objects/knife/omniobject3d-knife_019/Aligned.obj"
+      type: "actor"
+      position:  [-0.1, 0.15, 0.005]
+      orientation: [0.707, 0.0, 0.0, 0.707]
+      scale: 0.001
+      density: 100
+      afford_pos: [6.381599, -28.242428, -4.161556]
+      function_pos: [0.530494, 28.763271, 12.308392]
+      target_closing: [0, 0, -1]
+      center_offset: [0.0, 0.0, -0.01] # related to finger length and keypoint position errors
+
+    - name: "knife6"
+      path: "assets/objects/knife/omniobject3d-knife_023/Aligned.obj"
+      type: "actor"
+      position: [-0.1, 0.15, 0.015]
+      orientation: [0.707, 0.0, 0.0, 0.707]
+      scale: 0.001
+      density: 100
+      afford_pos: [4.338580, -50.231014, -6.309626]
+      function_pos: [1.609589, 48.930721, 8.249201]
+      target_closing: [0, 0, -1]
+      center_offset: [0.0, 0.0, -0.01] # related to finger length and keypoint position errors
+
+    - name: "knife7"
+      path: "assets/objects/knife/omniobject3d-knife_028/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.15, 0.015]
+      orientation: [0.707, 0.0, 0.0, 0.707]
+      scale: 0.001
+      density: 100
+      afford_pos: [7.856683, -129.135147, -5.747903]
+      function_pos: [-1.159196, 130.347382, 12.284286]
+      target_closing: [0, 0, -1]
+      center_offset: [0.0, 0.0, -0.01] # related to finger length and keypoint position errors
+
+    - name: "knife8"
+      path: "assets/objects/knife/omniobject3d-knife_030/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.15, 0.015]
+      orientation: [0.707, 0.0, 0.0, 0.707]
+      scale: 0.001
+      density: 100
+      afford_pos: [7.856683, -129.135147, -5.747903]
+      function_pos: [-1.159196, 130.347382, 12.284286]
+      target_closing: [0, 0, -1]
+      center_offset: [0.0, 0.0, -0.01] # related to finger length and keypoint position errors
+
+    - name: "knife9"
+      path: "assets/objects/knife/phocal-knife_002/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.15, 0.015]
+      orientation: [0.707, 0.0, 0.0, 0.707]
+      scale: 0.001
+      density: 100
+      afford_pos: [4.631495, -65.907112, -2.913152]
+      function_pos: [0.680225, 71.412331, 8.875833]
+      target_closing: [0, 0, -1]
+      center_offset: [0.0, 0.0, -0.01] # related to finger length and keypoint position errors
+    
+    - name: "knife10"
+      path: "assets/objects/knife/omniobject3d-knife_003/Aligned.obj"
+      type: "actor"
+      position: [-0.1, 0.15, 0.015]
+      orientation: [0.707, 0.0, 0.0, 0.707]
+      scale: 0.001
+      density: 50
+      afford_pos: [7.388825, -54.427338, -2.607506]
+      function_pos: [0.772495, 51.818268, 12.092445]
+      target_closing: [0, 0, -1]
+      center_offset: [0.0, 0.0, -0.01] # related to finger length and keypoint position errors
+    
+    - name: "knife11"
+      path: "assets/objects/knife/omniobject3d-knife_012/Aligned.obj"
+      type: "actor"
+      position: [-0.1, 0.15, 0.015]
+      orientation: [0.707, 0.0, 0.0, 0.707]
+      scale: 0.001
+      density: 100
+      afford_pos: [4.338580, -50.231014, -6.309626]
+      function_pos: [1.609589, 48.930721, 8.249201]
+      target_closing: [0, 0, -1]
+      center_offset: [0.0, 0.0, -0.01] # related to finger length and keypoint position errors
+
+    - name: "knife12"
+      path: "assets/objects/knife/omniobject3d-knife_013/Aligned.obj"
+      type: "actor"
+      position: [-0.1, 0.15, 0.015]
+      orientation: [0.707, 0.0, 0.0, 0.707]
+      scale: 0.001
+      density: 100
+      afford_pos: [6.028718, -38.890881, -4.977720]
+      function_pos: [1.294517, 64.422913, 10.492705]
+      target_closing: [0, 0, -1]
+      center_offset: [0.0, 0.0, -0.01] # related to finger length and keypoint position errors
+
+    - name: "knife13"
+      path: "assets/objects/knife/omniobject3d-knife_016/Aligned.obj"
+      type: "actor"
+      position: [-0.1, 0.15, 0.015]
+      orientation: [0.707, 0.0, 0.0, 0.707]
+      scale: 0.001
+      density: 100
+      afford_pos: [4.859701, -32.901833, -4.469711]
+      function_pos: [0.500927, 33.286438, 13.028182]
+      target_closing: [0, 0, -1]
+      center_offset: [0.0, 0.0, -0.01] # related to finger length and keypoint position errors
+    
+    - name: "knife14"
+      path: "assets/objects/knife/omniobject3d-knife_020/Aligned.obj"
+      type: "actor"
+      position: [-0.1, 0.15, 0.015]
+      orientation: [0.707, 0.0, 0.0, 0.707]
+      scale: 0.001
+      density: 100
+      afford_pos: [10.849817, -86.990837, -27.674841]
+      function_pos: [1.447986, 54.963814, -30.318556]
+      target_closing: [0, 0, -1]
+      center_offset: [0.0, 0.0, -0.01] # related to finger length and keypoint position errors
+
+    - name: "knife15"
+      path: "assets/objects/knife/omniobject3d-knife_021/Aligned.obj"
+      type: "articulation"
+      position: [-0.1, 0.15, 0.015]
+      orientation: [0.707, 0.0, 0.0, 0.707]
+      scale: 0.001
+      density: 100
+      afford_pos: [7.856683, -129.135147, -5.747903]
+      function_pos: [-1.159196, 130.347382, 12.284286]
+      target_closing: [0, 0, -1]
+      center_offset: [0.0, 0.0, -0.01] # related to finger length and keypoint position errors
+
+    - name: "knife16"
+      path: "assets/objects/knife/omniobject3d-knife_023/Aligned.obj"
+      type: "articulation"
+      position: [-0.1, 0.15, 0.015]
+      orientation: [0.707, 0.0, 0.0, 0.707]
+      scale: 0.001
+      density: 100
+      afford_pos: [7.856683, -129.135147, -5.747903]
+      function_pos: [-1.159196, 130.347382, 12.284286]
+      target_closing: [0, 0, -1]
+      center_offset: [0.0, 0.0, -0.01] # related to finger length and keypoint position errors
+
+    - name: "knife17"
+      path: "assets/objects/knife/omniobject3d-knife_024/Aligned.obj"
+      type: "actor"
+      position: [-0.1, 0.15, 0.015]
+      orientation: [0.707, 0.0, 0.0, 0.707]
+      scale: 0.001
+      density: 100
+      afford_pos: [4.926401, -46.276917, -2.170809]
+      function_pos: [3.296592, 40.439022, 7.940307]
+      target_closing: [0, 0, -1]
+      center_offset: [0.0, 0.0, -0.01] # related to finger length and keypoint position errors
+
+    - name: "knife18"
+      path: "assets/objects/knife/omniobject3d-knife_025/Aligned.obj"
+      type: "articulation"
+      position: [-0.1, 0.15, 0.015]
+      orientation: [0.707, 0.0, 0.0, 0.707]
+      scale: 0.001
+      density: 100
+      afford_pos: [2.072526, -61.960190, -3.669955]
+      function_pos: [0.373628, 75.600998, 12.443351]
+      target_closing: [0, 0, -1]
+      center_offset: [0.0, 0.0, -0.01] # related to finger length and keypoint position errors
+
+    - name: "knife19"
+      path: "assets/objects/knife/omniobject3d-knife_031/Aligned.obj"
+      type: "articulation"
+      position: [-0.1, 0.15, 0.015]
+      orientation: [0.707, 0.0, 0.0, 0.707]
+      scale: 0.001
+      density: 100
+      afford_pos: [4.631495, -65.907112, -2.913152]
+      function_pos: [0.680225, 71.412331, 8.875833]
+      target_closing: [0, 0, -1]
+      center_offset: [0.0, 0.0, -0.01] # related to finger length and keypoint position errors

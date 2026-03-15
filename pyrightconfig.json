@@ -1,0 +1,10 @@
+{
+    "exclude": [
+        "**/__pycache__",
+        "assets",
+        "*demo*",
+        "*data*",
+        "results*",
+        "GEN_MESH"
+    ]
+}

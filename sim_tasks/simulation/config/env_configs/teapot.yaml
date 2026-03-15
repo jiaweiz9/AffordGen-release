@@ -1,0 +1,901 @@
+Teapot:
+  camera:
+    # eye: [0.4, 0.0, 0.3]
+    # target: [-0.2, 0.0, 0.25]
+
+    eye: [0.4, 0.5, 0.7]
+    target: [-0.2, 0.0, 0.25]
+
+    # eye: [0.2, 0.0, 0.5]
+    # target: [-0.2, 0.0, 0.1]
+
+    resolution: [512, 512] # RGBD sensor resolution 
+    fov: 1.57
+    near: 0.01
+    far: 100
+    render_size: 84 # size for human/eval rendering
+  robot:
+    qpos: [0.0, -0.164, 0, -2.431, 0, 2.268, 0.785, 0.04, 0.04]
+
+  random:
+    x: [-0.1, 0.1]
+    y: [-0.1, 0.1]
+    z: [0.0, 0.0]
+    w: [0.0, 3.14159]
+
+  workspace: [[-0.3, 0.5], [-0.5, 0.5], [0.002, 1.0]]
+
+  goals:
+    - name: "cup_4"
+      path: "assets/goals/cup4/object.obj"
+      type: "actor"
+      position: [-0.1, -0.35, 0.05]
+      orientation: [0.7, 0.7, 0, 0]
+      scale: 0.15
+      density: 200
+
+  objects:
+    - name: "teapot_0"
+      path: "assets/objects/teapot/google_scan-teapot_0170/urdf/urdf.urdf"
+      # path: "assets/objects/teapot/google_scan-teapot_0170/Aligned.obj"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.067]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 50
+      description: "real world scanned"
+      afford_pos: [-5.949336, 55.902882, -85.720207]
+      function_pos: [0.239061, 42.643559, 126.016922]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_1"
+      path: "assets/objects/teapot/omniobject3d-teapot_001/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.081347]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-8.385924, 53.361786, -53.329655]
+      function_pos: [7.364501, 64.932159, 93.357185]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_2"
+      path: "assets/objects/teapot/omniobject3d-teapot_003/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.101115]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-5.914088, 81.532845, -58.717072]
+      function_pos: [-2.70985, 67.165733, 87.586121]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_3"
+      path: "assets/objects/teapot/omniobject3d-teapot_005/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.067714]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 50
+      description: "omniobject3d"
+      afford_pos: [-10.302718, 60.38784, -55.849472]
+      function_pos: [-1.143956, 36.203712, 76.848503]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+
+    - name: "teapot_4"
+      path: "assets/objects/teapot/omniobject3d-teapot_013/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.090239]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-9.097078, 60.23407, -69.365898]
+      function_pos: [0.263359, 71.593025, 84.456818]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_5"
+      path: "assets/objects/teapot/omniobject3d-teapot_015/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.061618]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-5.034388, 57.8092, -38.938416]
+      function_pos: [3.522718, 38.986717, 73.507607]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_6"
+      path: "assets/objects/teapot/omniobject3d-teapot_019/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.030007]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-0.724857, 12.154849, -45.963398]
+      function_pos: [3.809799, 11.585684, 66.09697]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_7"
+      path: "assets/objects/teapot/omniobject3d-teapot_020/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.032683]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-1.040005, 15.51793, -45.95293]
+      function_pos: [4.351812, 11.468422, 57.596249]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_8"
+      path: "assets/objects/teapot/omniobject3d-teapot_022/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.031763]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-3.569796, 13.028128, -40.483486]
+      function_pos: [3.953077, 8.673862, 57.211662]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_9"
+      path: "assets/objects/teapot/omniobject3d-teapot_024/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.037602]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-4.694181, 10.330267, -37.068001]
+      function_pos: [4.881726, 9.253162, 53.709148]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_10"
+      path: "assets/objects/teapot/omniobject3d-teapot_028/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.039159]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-5.653967, 17.002352, -42.933247]
+      function_pos: [5.452568, 16.547874, 67.026321]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_11"
+      path: "assets/objects/teapot/omniobject3d-teapot_035/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.027857]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-0.448764, 25.99099, -39.82991]
+      function_pos: [5.960331, 20.98177, 57.504234]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_12"
+      path: "assets/objects/teapot/phocal-teapot_001/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.086857]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "phocal"
+      afford_pos: [-4.389476, 57.202263, -46.310413]
+      function_pos: [6.980767, 48.918198, 79.974091]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_13"
+      path: "assets/objects/teapot/phocal-teapot_002/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.076643]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "phocal"
+      afford_pos: [-3.488221, 49.609074, -74.025368]
+      function_pos: [3.296724, 30.0996, 89.541153]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_14"
+      path: "assets/objects/teapot/phocal-teapot_003/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.110802]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "phocal"
+      afford_pos: [-3.852758, 63.292503, -98.842888]
+      function_pos: [5.910635, 54.306549, 126.300865]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_15"
+      path: "assets/objects/teapot/phocal-teapot_007/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.067448]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "phocal"
+      afford_pos: [-0.728273, 43.364441, -93.187759]
+      function_pos: [6.95505, 36.037029, 104.386093]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_16"
+      path: "assets/objects/teapot/phocal-teapot_010/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.067204]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "phocal"
+      afford_pos: [-3.938722, 35.188824, -71.107803]
+      function_pos: [-0.149131, 28.300383, 96.704681]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_17"
+      path: "assets/objects/teapot/phocal-teapot_011/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.065208]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "phocal"
+      afford_pos: [-4.444901, 48.571911, -51.267548]
+      function_pos: [1.86005, 47.825951, 98.281754]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_18"
+      path: "assets/objects/teapot/phocal-teapot_012/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.093131]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "phocal"
+      afford_pos: [-1.580006, 45.495392, -81.110893]
+      function_pos: [6.982679, 60.955879, 102.89669]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_19"
+      path: "assets/objects/teapot/phocal-teapot_016/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.041911]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "phocal"
+      afford_pos: [-5.166973, 39.329327, -87.650833]
+      function_pos: [3.610507, 32.216534, 103.284637]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    ############ Test Set############
+    - name: "teapot_20"
+      path: "assets/objects/teapot/omniobject3d-teapot_002/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.104]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-8.394774, 71.325043, -67.390236]
+      function_pos: [15.283503, 86.317482, 80.08963]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_21"
+      path: "assets/objects/teapot/omniobject3d-teapot_004/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.10]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-4.905668, 53.331268, -50.327564]
+      function_pos: [8.480829, 46.930035, 88.129738]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_22"
+      path: "assets/objects/teapot/omniobject3d-teapot_006/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-5.674386, 66.514671, -50.028069]
+      function_pos: [1.382711, 51.22506, 87.78717]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_23"
+      path: "assets/objects/teapot/omniobject3d-teapot_007/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-0.25548, 64.822441, -47.195332]
+      function_pos: [-0.017312, 49.767105, 87.576157]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_24"
+      path: "assets/objects/teapot/omniobject3d-teapot_008/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.104]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-7.781511, 85.936859, -46.314487]
+      function_pos: [3.247095, 88.555687, 86.549156]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_25"
+      path: "assets/objects/teapot/omniobject3d-teapot_009/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.092]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-9.498663, 63.832775, -54.285862]
+      function_pos: [0.877519, 54.072056, 84.260841]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_26"
+      path: "assets/objects/teapot/omniobject3d-teapot_011/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-10.014173, 66.254997, -43.382984]
+      function_pos: [23.406851, 70.790085, 67.513237]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_27"
+      path: "assets/objects/teapot/omniobject3d-teapot_012/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.10]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-5.784255, 73.714249, -69.691986]
+      function_pos: [7.765678, 95.707619, 81.263214]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_28"
+      path: "assets/objects/teapot/omniobject3d-teapot_016/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-5.579756, 39.789261, -31.498005]
+      function_pos: [5.829197, 42.357674, 60.773438]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_29"
+      path: "assets/objects/teapot/omniobject3d-teapot_018/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-1.185974, 11.910636, -32.928295]
+      function_pos: [3.2442, 9.530517, 58.459991]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_30"
+      path: "assets/objects/teapot/omniobject3d-teapot_021/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-1.196784, 17.599386, -46.718849]
+      function_pos: [2.439032, 12.92279, 63.426292]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_31"
+      path: "assets/objects/teapot/omniobject3d-teapot_023/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-0.055903, 16.335402, -44.47958]
+      function_pos: [3.144485, 15.41381, 59.988373]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_32"
+      path: "assets/objects/teapot/omniobject3d-teapot_025/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-3.187051, 23.513563, -45.723595]
+      function_pos: [2.212959, 25.693302, 61.32468]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_33"
+      path: "assets/objects/teapot/omniobject3d-teapot_026/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-3.040369, 19.199711, -45.716927]
+      function_pos: [2.88903, 15.897628, 71.369469]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_34"
+      path: "assets/objects/teapot/omniobject3d-teapot_030/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-13.840039, 54.367016, -56.878918]
+      function_pos: [3.248566, 87.765137, 64.689911]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+
+    - name: "teapot_35"
+      path: "assets/objects/teapot/omniobject3d-teapot_034/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-3.997318, 40.167858, -69.875931]
+      function_pos: [8.993558, 33.254204, 98.585373]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_36"
+      path: "assets/objects/teapot/omniobject3d-teapot_036/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-2.484243, 21.562243, -51.68568]
+      function_pos: [2.764561, 24.58567, 67.140465]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_37"
+      path: "assets/objects/teapot/omniobject3d-teapot_037/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-2.677514, 20.683992, -45.436729]
+      function_pos: [7.941579, 24.127022, 63.93737]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_38"
+      path: "assets/objects/teapot/omniobject3d-teapot_038/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 200
+      description: "omniobject3d"
+      afford_pos: [-2.021611, 25.56642, -41.817417]
+      function_pos: [7.344734, 21.039845, 55.895477]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_39"
+      path: "assets/objects/teapot/phocal-teapot_004/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "phocal"
+      afford_pos: [-7.318802, 36.30233, -77.163696]
+      function_pos: [3.956012, 39.078926, 102.296738]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_40"
+      path: "assets/objects/teapot/phocal-teapot_005/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "phocal"
+      afford_pos: [-2.369234, 18.984827, -56.664597]
+      function_pos: [1.522099, 18.262356, 81.292992]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_41"
+      path: "assets/objects/teapot/phocal-teapot_008/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "phocal"
+      afford_pos: [-7.510276, 27.05529, -97.19265]
+      function_pos: [-2.430842, 30.632801, 126.655174]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+
+    - name: "teapot_42"
+      path: "assets/objects/teapot/phocal-teapot_013/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.092]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "phocal"
+      afford_pos: [-5.245407, 37.299194, -59.990726]
+      function_pos: [3.285018, 30.105448, 93.676376]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_43"
+      path: "assets/objects/teapot/phocal-teapot_014/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.1]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "phocal"
+      afford_pos: [-3.465834, 22.906841, -61.635979]
+      function_pos: [7.62319, 27.475624, 75.557999]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_44"
+      path: "assets/objects/teapot/phocal-teapot_015/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.092]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "phocal"
+      afford_pos: [-4.338238, 39.628815, -85.195114]
+      function_pos: [1.667233, 36.385109, 115.087303]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_45"
+      path: "assets/objects/teapot/phocal-teapot_017/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.092]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "phocal"
+      afford_pos: [-5.596951, 36.126221, -82.871071]
+      function_pos: [5.97816, 20.72752, 105.397766]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_46"
+      path: "assets/objects/teapot/phocal-teapot_018/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.092]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "phocal"
+      afford_pos: [-4.974954, 24.288141, -55.913837]
+      function_pos: [-1.267082, 20.347181, 79.846176]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    - name: "teapot_47"
+      path: "assets/objects/teapot/phocal-teapot_019/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.092]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.001
+      density: 200
+      description: "phocal"
+      afford_pos: [-0.73696, 29.34868, -48.511108]
+      function_pos: [11.357059, 21.323999, 71.651535]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+    
+    - name: "teapot_48"
+      path: "assets/objects/teapot/output_mesh_Yixing_1/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.092]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.1
+      density: 200
+      description: "phocal"
+      afford_pos: [-0.01311688, 0.78821, -0.0341039]
+      function_pos: [-0.002623, -0.19150649, 0.955407858]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+
+    # - name: "teapot_51"
+    #   path: "assets/objects_old/teapot_add_processed/teapot_add_000/urdf/urdf.urdf"
+    #   type: "articulation"
+    #   position: [-0.1, 0.05, 0.092]
+    #   orientation: [0.707, 0.707, 0, 0.0]
+    #   scale: 0.1
+    #   density: 200
+    #   description: "phocal"
+    #   afford_pos: [0.900013, 65.50071, -63.255787]
+    #   function_pos: [-12.567334, 38.523441, 80.347939]
+    #   target_closing: [-1.0, 0.0, 0.0]
+    #   center_offset: [0.0, 0.0, -0.025]
+
+    # - name: "teapot_52"
+    #   path: "assets/objects_old/teapot_add_processed/teapot_add_001/urdf/urdf.urdf"
+    #   type: "articulation"
+    #   position: [-0.1, 0.05, 0.092]
+    #   orientation: [0.707, 0.707, 0, 0.0]
+    #   scale: 0.1
+    #   density: 200
+    #   description: "phocal"
+    #   afford_pos: [0.900013, 65.50071, -63.255787]
+    #   function_pos: [-12.567334, 38.523441, 80.347939]
+    #   target_closing: [-1.0, 0.0, 0.0]
+    #   center_offset: [0.0, 0.0, -0.025]
+
+    # - name: "teapot_53"
+    #   path: "assets/objects_old/teapot_add_processed/teapot_add_002/urdf/urdf.urdf"
+    #   type: "articulation"
+    #   position: [-0.1, 0.05, 0.092]
+    #   orientation: [0.707, 0.707, 0, 0.0]
+    #   scale: 0.1
+    #   density: 200
+    #   description: "phocal"
+    #   afford_pos: [-0.07373543, 0.67853902, -0.24760294]
+    #   function_pos: [0.12737649, 0.22324866, 0.84651056]
+    #   target_closing: [-1.0, 0.0, 0.0]
+    #   center_offset: [0.0, 0.0, -0.025]
+
+    # - name: "teapot_54"
+    #   path: "assets/objects_old/teapot_add_processed/teapot_add_003/urdf/urdf.urdf"
+    #   type: "articulation"
+    #   position: [-0.1, 0.05, 0.092]
+    #   orientation: [0.707, 0.707, 0, 0.0]
+    #   scale: 0.1
+    #   density: 200
+    #   description: "phocal"
+    #   afford_pos: [0.900013, 65.50071, -63.255787]
+    #   function_pos: [-12.567334, 38.523441, 80.347939]
+    #   target_closing: [-1.0, 0.0, 0.0]
+    #   center_offset: [0.0, 0.0, -0.025]
+
+    # - name: "teapot_55"
+    #   path: "assets/objects_old/teapot_add_processed/teapot_add_004/urdf/urdf.urdf"
+    #   type: "articulation"
+    #   position: [-0.1, 0.05, 0.092]
+    #   orientation: [0.707, 0.707, 0, 0.0]
+    #   scale: 0.1
+    #   density: 200
+    #   description: "phocal"
+    #   afford_pos: [0.900013, 65.50071, -63.255787]
+    #   function_pos: [-12.567334, 38.523441, 80.347939]
+    #   target_closing: [-1.0, 0.0, 0.0]
+    #   center_offset: [0.0, 0.0, -0.025]
+    
+    - name: "mug_15"
+      path: "assets/objects/mug/phocal-mug_017/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.067]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 200
+      description: "real world scanned"
+      function_pos: [0.7644709944725037, 18.20045280456543, -39.539306640625]
+      afford_pos: [ -5.202313, 21.697866, -28.109262]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+    
+    - name: "mug_16"
+      path: "assets/objects/mug/phocal-mug_018/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.067]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 200
+      description: "real world scanned"
+      function_pos: [0.726294994354248, 28.366342544555664, 42.0963134765625]
+      afford_pos: [ 5.331724, 17.684635, -32.585457]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+    
+    - name: "mug_20"
+      path: "assets/objects/mug/google_scan-mug_0438/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.067]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 200
+      description: "real world scanned"
+      function_pos: [ 5.000988006591797, 40.7033805847168, 61.1398811340332]
+      afford_pos: [ 8.995293, 30.469324, -47.918209]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+    
+    - name: "mug_21"
+      path: "assets/objects/mug/omniobject3d-mug_005/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.067]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 200
+      description: "real world scanned"
+      function_pos: [0.9823939800262451, 42.02933120727539, 56.51560974121094]
+      afford_pos: [ 9.36579, 34.06086, -42.012199]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+    
+    - name: "mug_22"
+      path: "assets/objects/mug/omniobject3d-mug_006/urdf/urdf.urdf"
+      type: "articulation"
+      position: [-0.1, 0.05, 0.067]
+      orientation: [0.707, 0.707, 0, 0.0]
+      scale: 0.0012
+      density: 200
+      description: "real world scanned"
+      function_pos: [ 3.5954558849334717, 42.76541519165039, 51.820343017578125]
+      afford_pos: [ -2.590789, 30.259565, -39.786301]
+      target_closing: [-1.0, 0.0, 0.0]
+      center_offset: [0.0, 0.0, -0.025]
+    
+    # - name: "mug_23"
+    #   path: "assets/objects/mug/phocal-mug_002/urdf/urdf.urdf"
+    #   type: "articulation"
+    #   position: [-0.1, 0.05, 0.067]
+    #   orientation: [0.707, 0.707, 0, 0.0]
+    #   scale: 0.0015
+    #   density: 200
+    #   description: "real world scanned"
+    #   function_pos: [ 6.72751, 18.590504, -39.223618]
+    #   afford_pos: [ 9.003781, 41.913006, -41.183212]
+    #   target_closing: [-1.0, 0.0, 0.0]
+    #   center_offset: [0.0, 0.0, -0.025]
+    
+    # - name: "mug_24"
+    #   path: "assets/objects/mug/phocal-mug_005/urdf/urdf.urdf"
+    #   type: "articulation"
+    #   position: [-0.1, 0.05, 0.067]
+    #   orientation: [0.707, 0.707, 0, 0.0]
+    #   scale: 0.0015
+    #   density: 200
+    #   description: "real world scanned"
+    #   function_pos: [ -6.360428, -19.498587, -35.923431]
+    #   afford_pos: [ 7.980693, 37.190334, -38.451241]
+    #   target_closing: [-1.0, 0.0, 0.0]
+    #   center_offset: [0.0, 0.0, -0.025]
+    
+    # - name: "mug_25"
+    #   path: "assets/objects/mug/phocal-mug_009/urdf/urdf.urdf"
+    #   type: "articulation"
+    #   position: [-0.1, 0.05, 0.067]
+    #   orientation: [0.707, 0.707, 0, 0.0]
+    #   scale: 0.0015
+    #   density: 200
+    #   description: "real world scanned"
+    #   function_pos: [ 0.655564, -26.076067, -41.598824]
+    #   afford_pos: [ -10.874199, 38.985622, -42.331024]
+    #   target_closing: [-1.0, 0.0, 0.0]
+    #   center_offset: [0.0, 0.0, -0.025]
+    
+    # - name: "mug_26"
+    #   path: "assets/objects/mug/phocal-mug_010/urdf/urdf.urdf"
+    #   type: "articulation"
+    #   position: [-0.1, 0.05, 0.067]
+    #   orientation: [0.707, 0.707, 0, 0.0]
+    #   scale: 0.0015
+    #   density: 200
+    #   description: "real world scanned"
+    #   function_pos: [ 5.515457, -1.583596, -40.230015]
+    #   afford_pos: [ -5.673935, 26.749414, -40.62825]
+    #   target_closing: [-1.0, 0.0, 0.0]
+    #   center_offset: [0.0, 0.0, -0.025]
+    
+    # - name: "mug_27"
+    #   path: "assets/objects/mug/phocal-mug_015/urdf/urdf.urdf"
+    #   type: "articulation"
+    #   position: [-0.1, 0.05, 0.067]
+    #   orientation: [0.707, 0.707, 0, 0.0]
+    #   scale: 0.0015
+    #   density: 200
+    #   description: "real world scanned"
+    #   function_pos: [ 7.18205, -7.257477, -46.835129]
+    #   afford_pos: [ 7.999762, 38.172604, -46.591816]
+    #   target_closing: [-1.0, 0.0, 0.0]
+    #   center_offset: [0.0, 0.0, -0.025]
+    
+    # - name: "mug_28"
+    #   path: "assets/objects/mug/phocal-mug_019/urdf/urdf.urdf"
+    #   type: "articulation"
+    #   position: [-0.1, 0.05, 0.067]
+    #   orientation: [0.707, 0.707, 0, 0.0]
+    #   scale: 0.0015
+    #   density: 200
+    #   description: "real world scanned"
+    #   function_pos: [ -6.011214, -33.494278, -33.915604]
+    #   afford_pos: [ -8.546025, 36.971428, -39.758518]
+    #   target_closing: [-1.0, 0.0, 0.0]
+    #   center_offset: [0.0, 0.0, -0.025]
+    
+    # - name: "mug_29"
+    #   path: "assets/objects/mug/phocal-mug_020/urdf/urdf.urdf"
+    #   type: "articulation"
+    #   position: [-0.1, 0.05, 0.067]
+    #   orientation: [0.707, 0.707, 0, 0.0]
+    #   scale: 0.0015
+    #   density: 200
+    #   description: "real world scanned"
+    #   function_pos: [ 5.420989, -3.473844, -34.935326]
+    #   afford_pos: [ -5.144566, 31.540728, -37.82061]
+    #   target_closing: [-1.0, 0.0, 0.0]
+    #   center_offset: [0.0, 0.0, -0.025]
+
+
