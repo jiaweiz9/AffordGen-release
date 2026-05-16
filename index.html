@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="title" content="AffordGen: Generating Diverse Demonstrations for Generalizable Object Manipulation with Affordance Correspondence">
+  <meta name="description" content="AffordGen generates diverse affordance-grounded robot demonstrations from a few source demos, enabling strong in-category and cross-category object manipulation generalization.">
+  <meta name="keywords" content="robot manipulation, imitation learning, affordance correspondence, demonstration generation, visuomotor policy, sim-to-real, semantic correspondence">
+  <meta name="author" content="Jiawei Zhang, Kaizhe Hu, Yingqian Huang, Yuanchen Ju, Zhengrong Xue, Huazhe Xu">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AffordGen Project Page">
+  <meta property="og:title" content="AffordGen: Generating Diverse Demonstrations for Generalizable Object Manipulation with Affordance Correspondence">
+  <meta property="og:description" content="AffordGen generates diverse affordance-grounded robot demonstrations from a few source demos, enabling strong in-category and cross-category object manipulation generalization.">
+  <meta property="og:url" content="https://arxiv.org/abs/2604.10579">
+  <meta property="og:image" content="static/images/affordgen-teaser.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AffordGen teaser image">
+  <meta property="article:author" content="Jiawei Zhang">
+  <meta property="article:section" content="Research">
+  <meta property="article:tag" content="Robot Manipulation">
+  <meta property="article:tag" content="Imitation Learning">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AffordGen: Generating Diverse Demonstrations for Generalizable Object Manipulation with Affordance Correspondence">
+  <meta name="twitter:description" content="AffordGen generates diverse affordance-grounded robot demonstrations from a few source demos, enabling strong in-category and cross-category object manipulation generalization.">
+  <meta name="twitter:image" content="static/images/affordgen-teaser.png">
+  <meta name="twitter:image:alt" content="AffordGen teaser image">
+
+  <meta name="citation_title" content="AffordGen: Generating Diverse Demonstrations for Generalizable Object Manipulation with Affordance Correspondence">
+  <meta name="citation_author" content="Zhang, Jiawei">
+  <meta name="citation_author" content="Hu, Kaizhe">
+  <meta name="citation_author" content="Huang, Yingqian">
+  <meta name="citation_author" content="Ju, Yuanchen">
+  <meta name="citation_author" content="Xue, Zhengrong">
+  <meta name="citation_author" content="Xu, Huazhe">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_conference_title" content="CVPR 2026">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2604.10579">
+
+  <meta name="theme-color" content="#2563eb">
+  <meta name="msapplication-TileColor" content="#2563eb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <title>AffordGen | Academic Research</title>
+
+  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
+  <link rel="apple-touch-icon" href="static/images/favicon.ico">
+
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  </noscript>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script defer src="static/js/index.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "AffordGen: Generating Diverse Demonstrations for Generalizable Object Manipulation with Affordance Correspondence",
+    "description": "AffordGen generates diverse affordance-grounded robot demonstrations from a few source demos, enabling strong in-category and cross-category object manipulation generalization.",
+    "author": [
+      {"@type": "Person", "name": "Jiawei Zhang", "affiliation": {"@type": "Organization", "name": "Shanghai Qi Zhi Institute"}},
+      {"@type": "Person", "name": "Kaizhe Hu", "affiliation": {"@type": "Organization", "name": "Tsinghua University"}},
+      {"@type": "Person", "name": "Yingqian Huang", "affiliation": {"@type": "Organization", "name": "Fudan University"}},
+      {"@type": "Person", "name": "Yuanchen Ju", "affiliation": {"@type": "Organization", "name": "UC Berkeley"}},
+      {"@type": "Person", "name": "Zhengrong Xue", "affiliation": {"@type": "Organization", "name": "Tsinghua University"}},
+      {"@type": "Person", "name": "Huazhe Xu", "affiliation": {"@type": "Organization", "name": "Tsinghua University"}}
+    ],
+    "datePublished": "2026",
+    "publisher": {
+      "@type": "Organization",
+      "name": "CVPR 2026"
+    },
+    "url": "https://arxiv.org/abs/2604.10579",
+    "image": "static/images/affordgen-teaser.png",
+    "keywords": ["robot manipulation", "imitation learning", "affordance correspondence", "semantic correspondence", "visuomotor policy"],
+    "abstract": "Despite the recent success of modern imitation learning methods in robot manipulation, their performance is often constrained by geometric variations due to limited data diversity. Leveraging powerful 3D generative models and semantic foundation models, AffordGen uses the semantic correspondence of meaningful keypoints across large-scale 3D meshes to generate new robot manipulation trajectories and train a robust closed-loop visuomotor policy for strong zero-shot generalization.",
+    "isAccessibleForFree": true,
+    "mainEntity": {
+      "@type": "WebPage",
+      "@id": "https://arxiv.org/abs/2604.10579"
+    }
+  }
+  </script>
+</head>
+<body>
+  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <main id="main-content">
+    <section class="hero publication-header">
+      <div class="hero-body">
+        <div class="container is-max-desktop">
+          <div class="columns is-centered">
+            <div class="column has-text-centered">
+              <h1 class="title is-1 publication-title">AffordGen: Generating Diverse Demonstrations for Generalizable Object Manipulation with Affordance Correspondence</h1>
+              <div class="is-size-5 publication-authors">
+                <span class="author-block">Jiawei Zhang<sup>1</sup>,</span>
+                <span class="author-block">Kaizhe Hu<sup>2,1</sup>,</span>
+                <span class="author-block">Yingqian Huang<sup>1,3</sup>,</span>
+                <span class="author-block">Yuanchen Ju<sup>4</sup>,</span>
+                <span class="author-block">Zhengrong Xue<sup>2,1</sup>,</span>
+                <span class="author-block">Huazhe Xu<sup>2,1</sup></span>
+              </div>
+
+              <div class="is-size-5 publication-authors affiliations-row">
+                <span class="author-block"><sup>1</sup>Shanghai Qi Zhi Institute</span>
+                <span class="author-block"><sup>2</sup>Tsinghua University</span>
+                <span class="author-block"><sup>3</sup>Fudan University</span>
+                <span class="author-block"><sup>4</sup>UC Berkeley</span>
+              </div>
+
+              <div class="publication-venue">CVPR 2026</div>
+
+              <div class="column has-text-centered">
+                <div class="publication-links">
+                  <span class="link-block">
+                    <a href="static/pdfs/affordgen-paper.pdf" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon"><i class="fas fa-file-pdf"></i></span>
+                      <span>Paper</span>
+                    </a>
+                  </span>
+                  <span class="link-block">
+                    <a href="static/pdfs/affordgen-supp.pdf" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon"><i class="fas fa-file-alt"></i></span>
+                      <span>Supplementary</span>
+                    </a>
+                  </span>
+                  <span class="link-block">
+                    <a href="https://arxiv.org/abs/2604.10579" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon"><i class="ai ai-arxiv"></i></span>
+                      <span>arXiv</span>
+                    </a>
+                  </span>
+                  <span class="link-block">
+                    <a href="#video" class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon"><i class="fas fa-play-circle"></i></span>
+                      <span>Video</span>
+                    </a>
+                  </span>
+                  <span class="link-block">
+                    <button type="button" class="button is-normal is-rounded is-dark is-disabled" disabled>
+                      <span class="icon"><i class="fab fa-github"></i></span>
+                      <span>Code Coming Soon</span>
+                    </button>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero teaser">
+      <div class="container is-max-desktop">
+        <div class="hero-body">
+          <img class="teaser-image" src="static/images/affordgen-teaser.png" alt="AffordGen teaser showing large-scale affordance-aware demonstration generation" loading="eager">
+          <h2 class="subtitle has-text-centered section-note">
+            AffordGen scales a handful of source demonstrations into large, affordance-grounded manipulation datasets that generalize to unseen objects and new object categories.
+          </h2>
+        </div>
+      </div>
+    </section>
+
+    <section class="section hero is-light">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered is-variable is-6">
+          <div class="column is-two-thirds-desktop">
+            <h2 class="title is-3 has-text-centered">Abstract</h2>
+            <div class="content has-text-justified">
+              <p>
+                Despite the recent success of modern imitation learning methods in robot manipulation, their performance is often constrained by geometric variations due to limited data diversity. Leveraging powerful 3D generative models and semantic foundation models (VFMs), the proposed AffordGen framework overcomes this limitation by utilizing the semantic correspondence of meaningful keypoints across large-scale 3D meshes to generate new robot manipulation trajectories. This large-scale, affordance-aware dataset is then used to train a robust, closed-loop visuomotor policy, combining the semantic generalizability of affordances with the reactive robustness of end-to-end learning. Experiments in simulation and the real world show that policies trained with AffordGen achieve high success rates and enable zero-shot generalization to truly unseen objects, significantly improving data efficiency in robot learning.
+              </p>
+            </div>
+          </div>
+          <div class="column is-one-third-desktop">
+            <div class="figure-card contribution-card">
+              <h3 class="title is-5">Key Contributions</h3>
+              <ul class="contribution-list">
+                <li>Uses affordance correspondence as a generative source for synthesizing semantically meaningful robot demonstrations.</li>
+                <li>Scales a few human demonstrations to thousands of trajectories across novel objects and full 6D pose variations.</li>
+                <li>Trains closed-loop visuomotor policies that improve unseen-object and cross-category generalization in sim and real.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container is-max-desktop">
+        <h2 class="title is-3 has-text-centered">Method Overview</h2>
+        <p class="section-note has-text-centered">
+          AffordGen first decomposes a source demonstration, establishes semantic keypoint correspondence on 3D meshes, and then replays grasp and skill segments to generate diverse demonstrations for new objects.
+        </p>
+        <div class="figure-grid two-column">
+          <figure class="figure-card">
+            <img src="static/images/affordgen-pipeline.png" alt="AffordGen pipeline overview" loading="lazy">
+            <figcaption>
+              <strong>Pipeline.</strong> The framework preprocesses a source demonstration, predicts affordance/function correspondences, and generates diverse in-category and cross-category demonstrations.
+            </figcaption>
+          </figure>
+          <figure class="figure-card">
+            <img src="static/images/affordgen-correspondence.png" alt="AffordGen keypoint correspondence illustration" loading="lazy">
+            <figcaption>
+              <strong>Affordance correspondence.</strong> Key semantic points are transferred in canonical 3D space, enabling manipulation knowledge to move across object instances and categories.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section hero is-light">
+      <div class="container is-max-desktop">
+        <h2 class="title is-3 has-text-centered">Results</h2>
+        <div class="results-highlights">
+          <div class="highlight-card">
+            <span class="highlight-value">24.1%</span>
+            <span class="highlight-label">average improvement in simulation</span>
+          </div>
+          <div class="highlight-card">
+            <span class="highlight-value">24.3%</span>
+            <span class="highlight-label">average improvement in real-world tasks</span>
+          </div>
+          <div class="highlight-card">
+            <span class="highlight-value">Zero-shot</span>
+            <span class="highlight-label">generalization to unseen and cross-category objects</span>
+          </div>
+        </div>
+        <div class="figure-grid two-column">
+          <figure class="figure-card">
+            <img src="static/images/results-in-category.png" alt="In-category generalization results" loading="lazy">
+            <figcaption>
+              <strong>In-category generalization.</strong> AffordGen consistently improves success on unseen objects over DemoGen and CPGen across teapot pouring, mug hanging, knife cutting, and shoe organizing.
+            </figcaption>
+          </figure>
+          <figure class="figure-card">
+            <img src="static/images/results-cross-category.png" alt="Cross-category generalization results" loading="lazy">
+            <figcaption>
+              <strong>Cross-category transfer.</strong> AffordGen transfers behaviors such as <em>Teapot → Mug</em>, <em>Mug → Handbag</em>, and <em>Knife → Saw</em>, where baselines struggle to achieve non-trivial success.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container is-max-desktop">
+        <h2 class="title is-3 has-text-centered">Qualitative Tasks</h2>
+        <p class="section-note has-text-centered">Each card shows paired simulation and real-world examples generated from the same manipulation objective.</p>
+
+        <h3 class="title is-4 section-subtitle">In-Category Tasks</h3>
+        <div class="task-grid">
+          <article class="task-card">
+            <h4>Teapot Pouring</h4>
+            <div class="task-pair">
+              <figure><img src="static/images/sim-teapot.png" alt="Simulation teapot pouring" loading="lazy"><figcaption>Simulation</figcaption></figure>
+              <figure><img src="static/images/real-teapot.jpg" alt="Real-world teapot pouring" loading="lazy"><figcaption>Real world</figcaption></figure>
+            </div>
+          </article>
+          <article class="task-card">
+            <h4>Mug Hanging</h4>
+            <div class="task-pair">
+              <figure><img src="static/images/sim-mug.png" alt="Simulation mug hanging" loading="lazy"><figcaption>Simulation</figcaption></figure>
+              <figure><img src="static/images/real-mug.jpg" alt="Real-world mug hanging" loading="lazy"><figcaption>Real world</figcaption></figure>
+            </div>
+          </article>
+          <article class="task-card">
+            <h4>Knife Cutting</h4>
+            <div class="task-pair">
+              <figure><img src="static/images/sim-knife.png" alt="Simulation knife cutting" loading="lazy"><figcaption>Simulation</figcaption></figure>
+              <figure><img src="static/images/real-knife.jpg" alt="Real-world knife cutting" loading="lazy"><figcaption>Real world</figcaption></figure>
+            </div>
+          </article>
+          <article class="task-card">
+            <h4>Shoe Organizing</h4>
+            <div class="task-pair">
+              <figure><img src="static/images/sim-shoe.png" alt="Simulation shoe organizing" loading="lazy"><figcaption>Simulation</figcaption></figure>
+              <figure><img src="static/images/real-shoe.jpg" alt="Real-world shoe organizing" loading="lazy"><figcaption>Real world</figcaption></figure>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="title is-4 section-subtitle">Cross-Category Transfer</h3>
+        <div class="task-grid three-up">
+          <article class="task-card">
+            <h4>Teapot → Mug</h4>
+            <div class="task-pair">
+              <figure><img src="static/images/sim-teapot-cross-cat.png" alt="Simulation teapot to mug transfer" loading="lazy"><figcaption>Simulation</figcaption></figure>
+              <figure><img src="static/images/real-teapot-cross-cat.jpg" alt="Real-world teapot to mug transfer" loading="lazy"><figcaption>Real world</figcaption></figure>
+            </div>
+          </article>
+          <article class="task-card">
+            <h4>Mug → Handbag</h4>
+            <div class="task-pair">
+              <figure><img src="static/images/sim-mug-cross-cat.png" alt="Simulation mug to handbag transfer" loading="lazy"><figcaption>Simulation</figcaption></figure>
+              <figure><img src="static/images/real-mug-cross-cat.jpg" alt="Real-world mug to handbag transfer" loading="lazy"><figcaption>Real world</figcaption></figure>
+            </div>
+          </article>
+          <article class="task-card">
+            <h4>Knife → Saw</h4>
+            <div class="task-pair">
+              <figure><img src="static/images/sim-knife-cross-cat.png" alt="Simulation knife to saw transfer" loading="lazy"><figcaption>Simulation</figcaption></figure>
+              <figure><img src="static/images/real-knife-cross-cat.jpg" alt="Real-world knife to saw transfer" loading="lazy"><figcaption>Real world</figcaption></figure>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section hero is-light" id="video">
+      <div class="container is-max-desktop">
+        <h2 class="title is-3 has-text-centered">Video Overview</h2>
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-four-fifths">
+            <div class="publication-video video-shell">
+              <video poster="static/images/affordgen-teaser.png" controls preload="metadata">
+                <source src="static/videos/affordgen-overview.mp4" type="video/mp4">
+              </video>
+            </div>
+            <p class="section-note">This local overview video can be swapped to a public embed later when a shareable link is available.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="BibTeX">
+      <div class="container is-max-desktop content">
+        <div class="bibtex-header">
+          <h2 class="title">BibTeX</h2>
+          <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
+            <i class="fas fa-copy"></i>
+            <span class="copy-text">Copy</span>
+          </button>
+        </div>
+        <pre id="bibtex-code"><code>@article{zhang2026affordgen,
+  title={AffordGen: Generating Diverse Demonstrations for Generalizable Object Manipulation with Affordance Correspondence},
+  author={Zhang, Jiawei and Hu, Kaizhe and Huang, Yingqian and Ju, Yuanchen and Xue, Zhengrong and Xu, Huazhe},
+  journal={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year={2026},
+  url={https://arxiv.org/abs/2604.10579}
+}</code></pre>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="columns is-centered">
+          <div class="column is-8">
+            <div class="content">
+              <p>
+                This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>, adapted from <a href="https://nerfies.github.io" target="_blank">Nerfies</a>.
+                The site content summarizes the AffordGen paper and its accompanying local assets.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
