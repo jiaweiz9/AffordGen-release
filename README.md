@@ -25,7 +25,7 @@ pip install -e sim_tasks
 ## Demo Code
 Checkout ```affordgen/demo.ipynb``` for demonstrating on teapot task.
 
-## Assets and Checkpoints
+## 3D Object Assets for Generation
 Coming soon.
 
 ## Cite
