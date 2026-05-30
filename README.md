@@ -25,6 +25,9 @@ pip install -e sim_tasks
 ## Demo Code
 Checkout ```affordgen/demo.ipynb``` for demonstrating on teapot task.
 
+## Checkpoints
+Checkout the simulation pretrained checkpoints at [GoogleDrive](https://drive.google.com/drive/folders/1zJhzBfazsUgtTCxEPBVRcGRjtbqdEsNw).
+
 ## 3D Object Assets for Generation
 Coming soon.
 
