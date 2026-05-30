@@ -23,7 +23,12 @@ pip install -e sim_tasks
 ```
 
 ## Demo Code
-Checkout ```affordgen/demo.ipynb``` for demonstrating on teapot task.
+Checkout ```affordgen/demo.ipynb``` or ```affordgen/demo.py``` for demonstrating on teapot task.
+
+Complete AffordGen generation scheme follows a 3-step prepration as shown in demo codes: 
+  1. Camera parameters prepration
+  2. Source demo preprocessing
+  3. New demo configuration
 
 ## Checkpoints
 Checkout the simulation pretrained checkpoints at [GoogleDrive](https://drive.google.com/drive/folders/1zJhzBfazsUgtTCxEPBVRcGRjtbqdEsNw).
