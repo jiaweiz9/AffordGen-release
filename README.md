@@ -30,8 +30,6 @@ Complete AffordGen generation scheme follows a 3-step prepration as shown in dem
   2. Source demo preprocessing
   3. New demo configuration
 
-## Checkpoints
-Checkout the simulation pretrained checkpoints at [GoogleDrive](https://drive.google.com/drive/folders/1zJhzBfazsUgtTCxEPBVRcGRjtbqdEsNw).
 
 ## 3D Assets for Generation
 The generated meshes used by AffordGen can be created using any text2mesh generation model. We will release the mesh dataset we previously used for generation tasks ASAP.
